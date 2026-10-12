@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anthonymanoel/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anthonymanoel)
-[![Email](https://img.shields.io/badge/Contato-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:anthonymanoel.dev@gmail.com)
+[![Email](https://img.shields.io/badge/Contato-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:anthonymanoel12@gmail.com)
 
 </div>
 
