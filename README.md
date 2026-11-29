@@ -1,104 +1,80 @@
 <div align="center">
 
-# Olá, eu sou o Anthony Manoel! 👋
+<sub>Hey, I'm</sub>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&width=550&lines=Sonho+de+inf%C3%A2ncia%3A+Engenharia+de+Computa%C3%A7%C3%A3o+%F0%9F%92%BB;Entusiasta+por+IoT%2C+ESP32+%26+Matter+Protocol+%F0%9F%8C%90;Desenvolvedor+de+Software+%26+Engenharia+de+Dados+%F0%9F%9A%80;Criando+agentes+de+IA+aut%C3%B4nomos+%26+automa%C3%A7%C3%B5es+%F0%9F%A4%96" alt="Typing SVG" />
-</p>
+# Anthony Manoel
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anthonymanoel/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anthonymanoel)
-[![Email](https://img.shields.io/badge/Contato-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:anthonymanoel12@gmail.com)
+**Data Engineer · Cloud & Data Platforms · Full-Stack & Applied AI**  
+<sub>Sorocaba, Brazil</sub>
+
+<br />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anthonymanoel/)
+[![Email](https://img.shields.io/badge/Say_Hi-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:anthonymanoel12@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/anthonymanoel)
 
 </div>
 
 ---
 
-### 🚀 Sobre Mim
+### About
 
-> *"Desde criança, quando olhava para placas de circuitos e computadores, meu maior sonho sempre foi me tornar **Engenheiro de Computação**."*
+I'm a **Data Engineer** based in Sorocaba, Brazil with **2+ years of experience** building data pipelines in corporate environments (**EM Engenharia**, **The Heineken Company**, **CNH Industrial**).
 
-Hoje, esse sonho de infância é o meu dia a dia. Sou graduando em **Engenharia de Computação** (UNIVESP) e graduado em **Análise e Desenvolvimento de Sistemas**, combinando a paixão pelo hardware e eletrônica com a engenharia de software e análise de dados moderna.
-
-- 🌐 **Entusiasta de IoT & Sistemas Embarcados:** Fascinado por conectar o mundo físico à nuvem. Trabalho com projetos práticos envolvendo **ESP32, microcontroladores, protocolos IoT (Matter, MQTT, Wi-Fi/BLE)** e automações inteligentes.
-- ⚙️ **Software & Dados:** Experiência prática desenvolvendo pipelines em grande escala (+130M registros em Databricks/Azure), rotinas eficientes em Python e SQL, e criação de **Agentes Autônomos de IA** e scrapers modernos.
-- 🏢 **Vivência Corporativa:** Atuação com automação de processos e engenharia em ecossistemas de empresas como *Heineken, CNH Industrial e Unigrà*.
-- 🐧 **Ambiente:** Focado no ecossistema **Linux / WSL**, automação de scripts em Bash e integração contínua.
+I design scalable data platforms and software — from **Spark SQL** pipelines on **Databricks** unifying **130M+ rows** and **Medallion architectures** built from scratch to serverless **AWS** pipelines with S3, Glue Data Catalog, and Athena. Experienced extracting analytical models from ERP systems (**SAP BW HANA**) and collaborating with global teams in English.
 
 ---
 
-### 📊 KPIs & Estatísticas do GitHub
+### Stacks
+
+| Area | Core Stack | Highlights |
+| :--- | :--- | :--- |
+| **Data Engineering & Processing** | `Python` · `PySpark` · `Spark SQL` · `SQL` | End-to-end ETL/ELT pipelines, Medallion architecture (Bronze / Silver / Gold), Data Lakes, API ingestion, SQL Server, MySQL, PostgreSQL & Azure SQL. |
+| **Cloud & Data Platforms** | `AWS` · `Databricks` · `Azure` | AWS (S3, Athena, Glue Data Catalog, Lambda, SQS, EC2 Graviton, RDS PostgreSQL, CloudFront, SSM), Databricks (Workflows/Jobs, Spark SQL, Genie AI) & Azure enterprise sources. |
+| **BI, Analytics & Low-Code** | `Power BI` · `QlikSense` · `Power Platform` | Power BI (Dataflows, DAX, Star Schema modeling), QlikSense dashboards for LATAM & global leadership, Power Apps & Power Automate workflows. |
+| **Full-Stack & Applied AI** | `.NET 8` · `React / TypeScript` · `FastAPI` | Clean Architecture, CQRS, EF Core, Capacitor (iOS/Android), offline-first sync (Dexie/IndexedDB), Whisper + LLM services (Pydantic v2) & WhatsApp Business API agents. |
+| **Enterprise Systems & Governance** | `SAP BW HANA` · `Bitrix24` · `Git / GitHub` | SAP BW HANA (Analysis for Office), Bitrix24 CRM, data lineage, metadata dictionaries, automated data quality checks & Docker Compose. |
+
+---
+
+### Featured Projects & Experience
+
+#### **Themelion** — *Creator, Full-Stack Engineer & Architect* · `B2B SaaS + Mobile`
+Multi-tenant B2B SaaS and offline-first mobile app for construction sites.
+- Architected a multi-tenant platform (`.NET 8`, Clean Architecture, CQRS, EF Core, PostgreSQL 16; `React/TypeScript` + Capacitor for iOS/Android) with fail-closed JWT tenant isolation, RBAC (5 roles), Argon2id, refresh-token rotation, and LGPD compliance.
+- Deployed a cost-optimized **AWS** stack (`~US$35–47/month`) with EC2 Graviton, Docker Compose, RDS PostgreSQL, private S3 (pre-signed URLs & Object Lock), Lambda + SQS + DLQ, CloudFront, SSM, and Budgets.
+- Built a `Python/FastAPI` AI engine (Whisper + LLM, Pydantic v2) turning field audio into structured daily reports in ~4 minutes, alongside a WhatsApp Business API agent with human approval.
+- Implemented offline-first sync (Dexie/IndexedDB, outbox pattern, idempotent delta sync) and triple-layer audit immutability with SHA-256 hashing.
+
+#### **EM Engenharia** — *Business Data Analyst & Data Engineer* · `Apr 2026 – Present`
+- Designed a **Medallion architecture** (Power BI Dataflows) from scratch for an operation with no centralized data infrastructure, eliminating silos.
+- Reverse-engineered undocumented rebate and commission processes into clean, traceable **Star Schema** models.
+- Tuned financial and commercial datasets, cutting processing overhead by **30%+**.
+
+#### **The Heineken Company** — *Sales Data Analyst* · `Aug 2025 – Apr 2026`
+- Extracted analytical views from **SAP BW HANA** via Analysis for Office to power Sell-in/Sell-out executive BI for Sales Directors.
+- Replaced manual spreadsheets with automated Power BI Dataflows, saving **~30 hours/month**.
+- Documented the analytical environment (metadata dictionary & data lineage) and built a Power Apps + Power Automate approval workflow integrated with Power BI (**50+ requests/month**).
+
+#### **CNH Industrial** — *Data Analyst | Data Engineer | BI* · `Sep 2024 – Aug 2025`
+- Built a large-scale **Spark SQL** pipeline on **Databricks** (Workflows/Jobs) unifying 3 transactional tables (**130M+ rows**), reducing a week-long manual validation to a few hours.
+- Delivered LATAM and global leadership dashboards across Databricks, QlikSense, Azure, and Power BI.
+- Trained and validated **Databricks Genie AI** queries against business rules, reaching **100% accuracy** (~20 views/day, **~5 hours/week** saved), and introduced Git/GitHub versioning to the team.
+
+#### **Unifast** — *Systems Analyst* · `Jan 2023 – Jun 2023`
+- Managed ERP help-desk operations, Bitrix24 CRM training, lead file cleansing/deduplication, and internal process automation.
+
+---
+
+### GitHub Overview
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td align="center" width="50%">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=anthonymanoel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=61afef&text_color=abb2bf&icon_color=98c379" alt="GitHub Stats" />
-      </td>
-      <td align="center" width="50%">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anthonymanoel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=61afef&text_color=abb2bf" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-
-  <br />
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anthonymanoel&theme=tokyonight&hide_border=true&stroke=61afef&ring=61afef&fire=e06c75" alt="GitHub Streak" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=anthonymanoel&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=ffffff&text_color=9ca3af&icon_color=61afef" alt="GitHub Stats" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anthonymanoel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0d1117&title_color=ffffff&text_color=9ca3af" alt="Top Languages" />
 </div>
 
 ---
 
-### 🛠️ Stack & Tecnologias
-
-#### 🌐 IoT, Hardware & Sistemas Embarcados
-<p align="left">
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Matter_Protocol-000000?style=flat-square&logo=connectivity-standards-alliance&logoColor=white" alt="Matter" />
-  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
-  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=eclipsemosquitto&logoColor=white" alt="MQTT" />
-  <img src="https://img.shields.io/badge/Linux_WSL-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-</p>
-
-#### 💻 Linguagens & Backend
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
-
-#### 🗄️ Dados, Engenharia & Cloud
-<p align="left">
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
-</p>
-
-#### 🤖 Inteligência Artificial, Automação & DevOps
-<p align="left">
-  <img src="https://img.shields.io/badge/AI_Agents-8A2BE2?style=flat-square&logo=openai&logoColor=white" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=microsoftpowerautomate&logoColor=white" alt="Power Automate" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-</p>
-
----
-
-### 💡 Em Destaque / Projetos Atuais
-
-- 🔌 **Sistemas Embarcados & Smart Home:** Pesquisas e desenvolvimento com **Matter Protocol** e automação residencial integrada.
-- 🧠 **Agentes Autônomos:** Criação de fluxos e agentes de IA orquestrados para automação de tarefas complexas e análise de dados.
-- 📈 **Pipelines de Dados:** Modelagem e orquestração de dados com foco em alta performance e escalabilidade.
-
----
-
 <div align="center">
-  <sub>Construído com ☕, curiosidade e muitas linhas de código. Vamos conversar? Conecte-se comigo no <a href="https://www.linkedin.com/in/anthonymanoel/">LinkedIn</a>!</sub>
+  <sub>Want to talk data architecture, cloud platforms, or software engineering? <a href="mailto:anthonymanoel12@gmail.com">Say hi</a> or connect on <a href="https://www.linkedin.com/in/anthonymanoel/">LinkedIn</a>.</sub>
 </div>
