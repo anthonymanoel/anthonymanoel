@@ -4,7 +4,7 @@
 
 # Anthony Manoel
 
-**Data Engineer · Cloud & Data Platforms · Full-Stack & Applied AI**  
+**Software & Data Engineer · Cloud & Data Platforms · Applied AI**  
 <sub>Sorocaba, Brazil</sub>
 
 <br />
@@ -19,7 +19,7 @@
 
 ### About
 
-I'm a **Data Engineer** based in Sorocaba, Brazil with **2+ years of experience** building data pipelines in corporate environments (**EM Engenharia**, **The Heineken Company**, **CNH Industrial**).
+I'm a **Software & Data Engineer** based in Sorocaba, Brazil with **2+ years of experience** building data pipelines in corporate environments (**EM Engenharia**, **The Heineken Company**, **CNH Industrial**).
 
 I design scalable data platforms and software — from **Spark SQL** pipelines on **Databricks** unifying **130M+ rows** and **Medallion architectures** built from scratch to serverless **AWS** pipelines with S3, Glue Data Catalog, and Athena. Experienced extracting analytical models from ERP systems (**SAP BW HANA**) and collaborating with global teams in English.
 
